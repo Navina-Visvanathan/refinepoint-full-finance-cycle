@@ -43,7 +43,7 @@ Don't add this column up. Some items are errors, and some are only the size of t
 3. [Staff expenses](#part-3-staff-expenses)
 4. [Month-end close with accruals](#part-4-month-end-close-with-accruals)
 5. [Mistakes I made and fixed](#mistakes-i-made-and-fixed)
-6. [What is not finished](#what-is-not-finished)
+6. [Approved, and still open](#approved-and-still-open)
 
 **About the images:** these are my own screenshots, cropped. Grey boxes hide real people's names. Kavin Rao, Meera Das and Arun Pillai are invented staff. Where I have no screenshot, I show a table and say so.
 
@@ -77,8 +77,8 @@ A **three-way match** compares the order, the delivery and the bill. If all thre
 
 | Bill | Result | What happened | What I did |
 | --- | --- | --- | --- |
-| RHP-318, KA-7721 | Matched | Order, goods and bill agree | Submitted for approval |
-| MP-DEC-26 | No PO | Warehouse rent, which needs no order | Submitted for approval |
+| RHP-318, KA-7721 | Matched | Order, goods and bill agree | Submitted, now approved |
+| MP-DEC-26 | No PO | Warehouse rent, which needs no order | Submitted, now approved |
 | rhp/318 | Possible duplicate | RHP-318 entered again | Cancelled |
 | VEW-1140 | Exception | Agreed price 1,340, charged 1,420 | Kept as a draft |
 | MHT-562 | Exception | 44 fans came, 50 were billed | Kept as a draft |
@@ -288,7 +288,7 @@ First I set a practice limit of ₹4,000 for one hotel spend. Then I typed four 
 | Hotel above the limit | −2,200 |
 | Cab with no bill | −640 |
 | Meal claimed twice | −480 |
-| **Submitted for approval** | **11,719** |
+| **Submitted, now approved** | **11,719** |
 
 ---
 
@@ -337,6 +337,8 @@ A **journal** is an entry that corrects the accounts. We don't erase the old ent
 | 12 | Money set aside for doubtful customers | 30 Sep | 3,14,696.95 | −3,14,696.95 |
 | 13 | Reverse the cost accruals | 1 Oct | 4,30,440.00 | October only |
 | 14 | Reverse the sales accrual | 1 Oct | 2,81,776.00 | October only |
+
+**Status:** I submitted all 14 journals, and an admin user has approved them in RefinePoint. They are not posted.
 
 **Why accruals?** We used electricity all through September, but the bill comes in October. If we wait for it, September looks cheaper than it was. So we enter a good estimate on 30 September.
 
@@ -401,8 +403,16 @@ RefinePoint does not show the profit as one figure on these pages. It is the tot
 
 **What I learnt:** look at the total after every step. Three of these four mistakes were visible in a total or a count.
 
-# What is not finished
+# Approved, and still open
 
-- The journals, the claims, three supplier bills and the 11 balances are waiting for a second person to approve or review them. RefinePoint does not let me approve my own work.
+RefinePoint does not let me approve my own work, so an admin user did it. This was the status on 28 December 2026:
+
+| What I submitted | Status |
+| --- | --- |
+| 14 journals | **Approved**, not posted |
+| 4 staff claims, ₹11,719 | **Approved**, not paid |
+| 3 supplier bills, ₹1,30,744 | **Approved**, not paid |
+| 11 balances | Prepared, still waiting for a review |
+
 - September is still open, not locked. 28 accounts have no proof yet.
 - No money was paid or recovered. This is a practice company.
